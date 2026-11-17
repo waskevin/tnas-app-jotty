@@ -1,9 +1,6 @@
 services:
   jotty:
-    image: 
-fccview/jotty
-:
-1.29.2
+    image: fccview/jotty:1.29.2
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
