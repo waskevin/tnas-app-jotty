@@ -1,0 +1,14 @@
+services:
+  jotty:
+    image: fccview/jotty:1.29.2
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
+      NODE_ENV: production
+    user: "1000:1000"
+    ports:
+      - "10043:3000"
+    volumes:
+      - ./data:/app/data
+      - ./config:/app/config
+      - ./cache:/app/.next/cache
